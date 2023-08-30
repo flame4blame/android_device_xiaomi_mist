@@ -7,6 +7,10 @@
 BOARD_SHIPPING_API_LEVEL := 31
 PRODUCT_SHIPPING_API_LEVEL := 34
 
+# Boot animation
+TARGET_SCREEN_HEIGHT := 1640
+TARGET_SCREEN_WIDTH := 720
+
 # Inherit from xiaomi sm4450-common
 $(call inherit-product, device/xiaomi/sm4450-common/common.mk)
 
