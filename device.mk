@@ -20,6 +20,9 @@ PRODUCT_PACKAGES += \
     FrameworkResMistCN \
     FrameworkResMistGL
 
+# pKVM
+$(call inherit-product, packages/modules/Virtualization/apex/product_packages.mk)
+
 # Rootdir
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/init.mist.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.mist.rc
