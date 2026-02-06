@@ -3,6 +3,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# API levels
+BOARD_SHIPPING_API_LEVEL := 31
+PRODUCT_SHIPPING_API_LEVEL := 34
+
 # Inherit from xiaomi sm4450-common
 $(call inherit-product, device/xiaomi/sm4450-common/common.mk)
 
