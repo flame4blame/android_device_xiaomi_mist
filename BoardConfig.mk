@@ -5,6 +5,9 @@
 
 DEVICE_PATH := device/xiaomi/mist
 
+# Display
+TARGET_SCREEN_DENSITY := 440
+
 # Inherit from xiaomi sm4450-common
 include device/xiaomi/sm4450-common/BoardConfigCommon.mk
 
