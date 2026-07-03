@@ -62,6 +62,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
     'odm/etc/init/vendor.xiaomi.hw.touchfeature-service.rc': blob_fixup()
         .patch_file('blob-patches/touchfeature.patch'),
+    'vendor/lib64/hw/anc.hal.so': blob_fixup()
+        .add_needed('libion.so'),
 }  # fmt: skip
 
 
