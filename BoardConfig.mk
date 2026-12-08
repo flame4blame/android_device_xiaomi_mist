@@ -8,6 +8,9 @@ DEVICE_PATH := device/xiaomi/mist
 # Display
 TARGET_SCREEN_DENSITY := 440
 
+# Properties
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
+
 # Recovery
 TARGET_RECOVERY_FSTAB := device/xiaomi/sm4450-common/rootdir/etc/fstab_init_boot.default
 
