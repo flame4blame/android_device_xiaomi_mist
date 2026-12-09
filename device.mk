@@ -20,6 +20,10 @@ PRODUCT_PACKAGES += \
     FrameworkResMistCN \
     FrameworkResMistGL
 
+# Rootdir
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/rootdir/init.mist.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.mist.rc
+
 # Inherit from xiaomi sm4450-common
 $(call inherit-product, device/xiaomi/sm4450-common/common.mk)
 
