@@ -11,6 +11,16 @@ TARGET_SCREEN_DENSITY := 440
 # Recovery
 TARGET_RECOVERY_FSTAB := device/xiaomi/sm4450-common/rootdir/etc/fstab_init_boot.default
 
+# VINTF
+ODM_MANIFEST_SKUS := \
+	hcesim_dsds hcesim_ssss \
+	hcesimese_dsds hcesimese_ssss \
+	nonfc_dsds nonfc_ssss
+
+$(foreach sku,$(ODM_MANIFEST_SKUS), \
+    $(eval ODM_MANIFEST_$(call to-upper,$(sku))_FILES := \
+        $(DEVICE_PATH)/vintf/manifest_$(sku).xml))
+
 # Vendor security patch
 VENDOR_SECURITY_PATCH := 2026-05-05
 
