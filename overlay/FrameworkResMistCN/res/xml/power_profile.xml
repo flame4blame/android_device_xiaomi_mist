@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device name="Android">
+    <item name="none">0</item>
+    <item name="screen.on">149.73</item>
+    <item name="screen.full">621.14</item>
+    <array name="cpu.clusters.cores">
+        <value>6</value>
+        <value>2</value>
+    </array>
+    <array name="cpu.core_speeds.cluster0">
+        <value>499200</value>
+        <value>672000</value>
+        <value>806400</value>
+        <value>921600</value>
+        <value>1094400</value>
+        <value>1286400</value>
+        <value>1478400</value>
+        <value>1632000</value>
+        <value>1804800</value>
+        <value>1958400</value>
+    </array>
+    <array name="cpu.core_power.cluster0">
+        <value>51.75</value>
+        <value>58.52</value>
+        <value>62.23</value>
+        <value>66.68</value>
+        <value>74.85</value>
+        <value>87.95</value>
+        <value>93.53</value>
+        <value>98.61</value>
+        <value>101.43</value>
+        <value>104.14</value>
+    </array>
+    <array name="cpu.core_speeds.cluster1">
+        <value>691200</value>
+        <value>960000</value>
+        <value>1190400</value>
+        <value>1344000</value>
+        <value>1497600</value>
+        <value>1651200</value>
+        <value>1900800</value>
+        <value>2054400</value>
+        <value>2131200</value>
+        <value>2208000</value>
+        <value>2304000</value>
+    </array>
+    <array name="cpu.core_power.cluster1">
+        <value>83.19</value>
+        <value>94.31</value>
+        <value>103.34</value>
+        <value>128.26</value>
+        <value>180.58</value>
+        <value>195.09</value>
+        <value>231.45</value>
+        <value>250.84</value>
+        <value>267.08</value>
+        <value>299.31</value>
+        <value>329.89</value>
+    </array>
+    <item name="cpu.active">18.8</item>
+    <item name="cpu.idle">5.58</item>
+    <item name="cpu.suspend">0</item>
+    <item name="wifi.on">0.31</item>
+    <item name="wifi.active">126.59</item>
+    <item name="wifi.scan">30.58</item>
+    <item name="audio">26.34</item>
+    <item name="video">55.03</item>
+    <item name="camera.flashlight">144.92</item>
+    <item name="camera.avg">389.4</item>
+    <item name="gps.on">1.21</item>
+    <item name="radio.active">244.51</item>
+    <item name="radio.scanning">80.09</item>
+    <array name="radio.on">
+        <value>22.17</value>
+        <value>8</value>
+    </array>
+    <item name="modem.controller.idle">6</item>
+    <item name="modem.controller.rx">180</item>
+    <item name="modem.controller.tx">186</item>
+    <item name="modem.controller.voltage">3700</item>
+    <array name="memory.bandwidths">
+        <value>17</value>
+    </array>
+    <item name="wifi.controller.idle">1</item>
+    <item name="wifi.controller.rx">176</item>
+    <item name="wifi.controller.tx">200</item>
+    <array name="wifi.controller.tx_levels">
+        <value>1</value>
+    </array>
+    <item name="wifi.controller.voltage">3700</item>
+    <array name="wifi.batchedscan">
+        <value>.0001</value>
+        <value>.001</value>
+        <value>.01</value>
+        <value>.1</value>
+        <value>1</value>
+    </array>
+    <item name="bluetooth.active">15.43</item>
+    <item name="bluetooth.on">0.45</item>
+    <item name="bluetooth.controller.voltage">3700</item>
+    <item name="battery.capacity">8000</item>
+</device>

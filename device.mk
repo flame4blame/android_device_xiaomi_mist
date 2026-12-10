@@ -11,6 +11,12 @@ PRODUCT_SHIPPING_API_LEVEL := 36
 TARGET_SCREEN_HEIGHT := 2396
 TARGET_SCREEN_WIDTH := 1080
 
+# Overlay
+PRODUCT_PACKAGES += \
+    FrameworkResMist \
+    FrameworkResMistCN \
+    FrameworkResMistGL
+
 # Inherit from xiaomi sm4450-common
 $(call inherit-product, device/xiaomi/sm4450-common/common.mk)
 
