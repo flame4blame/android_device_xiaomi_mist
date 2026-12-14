@@ -4,8 +4,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-          package="com.android.systemui.flame">
-    <overlay android:targetPackage="com.android.systemui"
+          package="android.breeze">
+    <overlay android:targetPackage="android"
              android:isStatic="true"
-             android:priority="200"/>
+             android:priority="200" />
 </manifest>

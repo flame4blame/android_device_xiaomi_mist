@@ -1,0 +1,32 @@
+#
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Pick the audio calibration like the stock AGM does, it is
+# loaded from the ravelin_qrd directory.
+on init
+    mount none /vendor/etc/acdbdata/ravelin_qrd_cust_in /vendor/etc/acdbdata/ravelin_qrd bind
+
+on property:ro.boot.hwc=CN
+    mount none /vendor/etc/acdbdata/ravelin_qrd_cust_cn /vendor/etc/acdbdata/ravelin_qrd bind
+
+on boot
+    chown system system /dev/goodix_fp
+    chmod 0660 /dev/goodix_fp
+    chown system system /dev/silead_fp
+    chmod 0660 /dev/silead_fp
+
+on post-fs-data
+    mkdir /data/vendor/goodix 0770 system system
+    mkdir /data/vendor/silead 0770 system system
+
+on boot
+    chown system system /proc/touchscreen/proximity_switch
+    chown system system /proc/touchscreen/store_data_proximity
+    chown system system /sys/class/touch/touch_dev/palm_sensor
+    chown system system /sys/class/touch/touch_dev/gesture_double_tap_enabled
+    chmod 0664 /proc/touchscreen/proximity_switch
+    chmod 0664 /proc/touchscreen/store_data_proximity
+    chmod 0664 /sys/class/touch/touch_dev/palm_sensor
+    chmod 0664 /sys/class/touch/touch_dev/gesture_double_tap_enabled

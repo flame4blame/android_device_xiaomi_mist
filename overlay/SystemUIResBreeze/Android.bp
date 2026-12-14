@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "FrameworkResFlame",
+    name: "SystemUIResBreeze",
     vendor: true,
 }

@@ -3,14 +3,14 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/xiaomi/flame
+DEVICE_PATH := device/xiaomi/breeze
 
 # Display
-TARGET_SCREEN_DENSITY := 320
+TARGET_SCREEN_DENSITY := 440
 
 # Partitions
 BOARD_DTBOIMG_PARTITION_SIZE := 24117248
-BOARD_SUPER_PARTITION_SIZE := 7725907968
+BOARD_SUPER_PARTITION_SIZE := 6979321856
 
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
@@ -22,10 +22,10 @@ TARGET_RECOVERY_FSTAB := device/xiaomi/sm4450-common/rootdir/etc/fstab.default
 DEVICE_MANIFEST_RAVELIN_FILES += device/xiaomi/sm4450-common/vintf/manifest_dsds.xml
 
 # Vendor security patch
-VENDOR_SECURITY_PATCH := 2026-06-05
+VENDOR_SECURITY_PATCH := 2026-02-01
 
 # Inherit from xiaomi sm4450-common
 include device/xiaomi/sm4450-common/BoardConfigCommon.mk
 
 # Include the proprietary files BoardConfig.
-include vendor/xiaomi/flame/BoardConfigVendor.mk
+include vendor/xiaomi/breeze/BoardConfigVendor.mk
