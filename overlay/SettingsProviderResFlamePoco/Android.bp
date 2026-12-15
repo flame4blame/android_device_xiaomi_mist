@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "SettingsProviderOverlayResPoco",
+    name: "SettingsProviderResFlamePoco",
     vendor: true,
 }
