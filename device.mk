@@ -11,6 +11,9 @@ PRODUCT_SHIPPING_API_LEVEL := 36
 TARGET_SCREEN_HEIGHT := 2396
 TARGET_SCREEN_WIDTH := 1080
 
+# Init
+$(call soong_config_set_bool,XIAOMI_SM4450,HAS_INIT_BOOT,true)
+
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworkResMist \
