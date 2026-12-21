@@ -8,6 +8,10 @@ DEVICE_PATH := device/xiaomi/mist
 # Display
 TARGET_SCREEN_DENSITY := 440
 
+# Partitions
+BOARD_DTBOIMG_PARTITION_SIZE := 25165824
+BOARD_SUPER_PARTITION_SIZE := 10200547328
+
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 
