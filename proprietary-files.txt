@@ -1,12 +1,8 @@
 # All blobs from mist-user 17 CP2A.260605.016 OS4.0.9.0.XPUMIXM release-keys, unless pinned
 
 # ACDB
-vendor/etc/acdbdata/ravelin_qrd/QRD_ravelin_acdb_cal.acdb
-vendor/etc/acdbdata/ravelin_qrd/QRD_ravelin_workspaceFileXml.qwsp
-vendor/etc/acdbdata/ravelin_qrd_ato/QRD_ato_acdb_cal.acdb
-vendor/etc/acdbdata/ravelin_qrd_ato/QRD_ato_workspaceFileXml.qwsp
-vendor/etc/acdbdata/ravelin_qrd_cust/QRD_cust_acdb_cal.acdb
-vendor/etc/acdbdata/ravelin_qrd_cust/QRD_cust_workspaceFileXml.qwsp
+vendor/etc/acdbdata/ravelin_qrd_cust/QRD_cust_acdb_cal.acdb:vendor/etc/acdbdata/ravelin_qrd/QRD_cust_acdb_cal.acdb
+vendor/etc/acdbdata/ravelin_qrd_cust/QRD_cust_workspaceFileXml.qwsp:vendor/etc/acdbdata/ravelin_qrd/QRD_cust_workspaceFileXml.qwsp
 
 # ADSP-Modules
 vendor/lib/rfsa/adsp/libdsp_streamer_binning.so
